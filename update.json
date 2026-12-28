@@ -1,0 +1,76 @@
+{
+  "version": "1.6.3",
+  "notes": "· 改善快捷键和鼠标偶尔唤不出 Dock 的问题。全屏时也能用快捷键临时唤出。\n· 如果仍未显示，右键托盘图标，选择「恢复显示 Dock」。",
+  "downloads": [
+    {
+      "url": "https://ghfast.top/https://github.com/snow005128-cyber/MyDock-releases/raw/dist/SnowDock.exe"
+    },
+    {
+      "url": "https://gh-proxy.com/https://github.com/snow005128-cyber/MyDock-releases/raw/dist/SnowDock.exe"
+    },
+    {
+      "url": "https://codeload.github.com/snow005128-cyber/MyDock-releases/zip/refs/heads/dist",
+      "zipEntry": "SnowDock.exe"
+    },
+    {
+      "url": "https://github.com/snow005128-cyber/MyDock-releases/raw/dist/SnowDock.exe"
+    }
+  ],
+  "sha256": "86d703291ee8a0d66a5e579238d84e84d8bed3893fc3c775ebfbb035d238aae8",
+  "size": 82143121,
+  "package": {
+    "fileBases": [
+      "https://ghfast.top/https://github.com/snow005128-cyber/MyDock-releases/raw/dist/app/",
+      "https://gh-proxy.com/https://github.com/snow005128-cyber/MyDock-releases/raw/dist/app/",
+      "https://github.com/snow005128-cyber/MyDock-releases/raw/dist/app/"
+    ],
+    "files": [
+      {
+        "name": "Microsoft.Windows.SDK.NET.dll",
+        "sha256": "0ec371d93798852e36461c8adddbeadce0f963a04752f0b64e54fe19c1c834a7",
+        "size": 24877600,
+        "packedSize": 6124638
+      },
+      {
+        "name": "SnowDock.deps.json",
+        "sha256": "2e34902467816b9832b32a8c13e97547da7aa3079e97d78b906bc2c647b5a7e0",
+        "size": 1132,
+        "packedSize": 380
+      },
+      {
+        "name": "SnowDock.dll",
+        "sha256": "7fc2c683527f6d0df96f9501b8e61bfc9c7c6a6aae72695974c735da61a89bf3",
+        "size": 570880,
+        "packedSize": 359422
+      },
+      {
+        "name": "SnowDock.exe",
+        "sha256": "39991abb26e460456e03e2dddfc5c1ab8d9ba3ca358e6a61547229d5bf654ac1",
+        "size": 211968,
+        "packedSize": 119831
+      },
+      {
+        "name": "SnowDock.runtimeconfig.json",
+        "sha256": "96bc2946dff8790400d652ec7f8de7bb043e954980d59470c112788b68a1fbd3",
+        "size": 519,
+        "packedSize": 289
+      },
+      {
+        "name": "WinRT.Runtime.dll",
+        "sha256": "bcf3a14e8712a90837fc5c0d8c8a24696af2bd7f74e9767597ec81ededfb23db",
+        "size": 528944,
+        "packedSize": 184404
+      }
+    ],
+    "runtime": {
+      "version": "10.0.15",
+      "sha256": "23f0cb1ac3918d67c92a0b1a289933205043fcc646b75695edb71be9f11e84f8",
+      "size": 73556384,
+      "urls": [
+        "https://ghfast.top/https://github.com/snow005128-cyber/MyDock-releases/raw/dist/runtime/snowdock-runtime-10.0.15.zip",
+        "https://gh-proxy.com/https://github.com/snow005128-cyber/MyDock-releases/raw/dist/runtime/snowdock-runtime-10.0.15.zip",
+        "https://github.com/snow005128-cyber/MyDock-releases/raw/dist/runtime/snowdock-runtime-10.0.15.zip"
+      ]
+    }
+  }
+}
